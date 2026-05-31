@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Krishnexora Technologies — premium software development service details." />
+  <title>Service | Krishnexora Technologies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-detail">
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header is-scrolled" id="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="index.html" class="logo" aria-label="Krishnexora Technologies home">
+        <span class="logo-mark" aria-hidden="true">◆</span>
+        <span class="logo-text">
+          <span class="logo-name">Krishnexora</span>
+          <span class="logo-suffix">Technologies</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html#services" class="nav-link">Services</a></li>
+        <li><a href="index.html#process" class="nav-link">Process</a></li>
+        <li><a href="index.html#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="index.html#testimonials" class="nav-link">Clients</a></li>
+        <li><a href="index.html#contact" class="nav-link nav-link--cta">Book a Call</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Services list (shown when no slug or invalid service in URL) -->
+    <section class="section services detail-services" id="detail-services-list" hidden aria-labelledby="detail-services-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">What we deliver</p>
+          <h1 id="detail-services-heading">Our services</h1>
+          <p class="section-lead" id="detail-services-lead">
+            Choose a service to explore capabilities, deliverables, and how we work with your team.
+          </p>
+        </header>
+        <div class="services-grid" id="detail-services-grid" role="list"></div>
+      </div>
+    </section>
+
+    <!-- Service detail content (filled by JavaScript) -->
+    <div id="detail-content" hidden>
+      <section class="detail-hero" aria-labelledby="detail-title">
+        <div class="detail-hero-bg" aria-hidden="true"></div>
+        <div class="container detail-hero-inner">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <ol>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="index.html#services">Services</a></li>
+              <li aria-current="page" id="breadcrumb-current">Service</li>
+            </ol>
+          </nav>
+
+          <div class="detail-hero-grid">
+            <div class="detail-hero-text reveal">
+              <div class="service-icon service-icon--lg" id="detail-icon" aria-hidden="true"></div>
+              <p class="eyebrow">Service</p>
+              <h1 id="detail-title">Service Title</h1>
+              <p class="detail-tagline" id="detail-tagline"></p>
+              <p class="detail-summary" id="detail-summary"></p>
+              <ul class="service-tags detail-tags" id="detail-tags" role="list"></ul>
+              <div class="detail-hero-actions">
+                <a href="index.html#contact" class="btn btn--primary">Request Proposal</a>
+                <a href="index.html#pricing" class="btn btn--ghost">View Pricing</a>
+              </div>
+              <p class="detail-starting">
+                Starting at <strong id="detail-starting-at"></strong>
+              </p>
+            </div>
+            <figure class="detail-hero-media reveal">
+              <img id="detail-hero-img" src="" alt="" width="960" height="720" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section detail-overview" aria-labelledby="overview-heading">
+        <div class="container detail-split">
+          <figure class="detail-overview-media reveal">
+            <img id="detail-overview-img" src="" alt="" width="800" height="600" loading="lazy" />
+          </figure>
+          <div class="detail-overview-content">
+            <header class="reveal">
+              <p class="eyebrow">Overview</p>
+              <h2 id="overview-heading">What you get</h2>
+            </header>
+            <div class="detail-overview-body reveal" id="detail-overview"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section detail-features" aria-labelledby="features-heading">
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="eyebrow">Capabilities</p>
+            <h2 id="features-heading">What's included</h2>
+          </header>
+          <ul class="detail-feature-list" id="detail-features" role="list"></ul>
+        </div>
+      </section>
+
+      <section class="section detail-deliverables" aria-labelledby="deliverables-heading">
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="eyebrow">Outcomes</p>
+            <h2 id="deliverables-heading">Key deliverables</h2>
+          </header>
+          <div class="detail-deliverables-grid" id="detail-deliverables"></div>
+        </div>
+      </section>
+
+      <section class="section detail-process" aria-labelledby="detail-process-heading">
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="eyebrow">Our approach</p>
+            <h2 id="detail-process-heading">How we deliver this service</h2>
+          </header>
+          <ol class="detail-process-steps" id="detail-process"></ol>
+        </div>
+      </section>
+
+      <section class="section detail-related" aria-labelledby="related-heading">
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="eyebrow">Explore more</p>
+            <h2 id="related-heading">Related services</h2>
+          </header>
+          <div class="services-grid detail-related-grid" id="detail-related"></div>
+        </div>
+      </section>
+
+      <section class="cta-band" aria-labelledby="detail-cta-heading">
+        <div class="cta-band-bg" aria-hidden="true">
+          <img src="images/cta.jpg" alt="" width="1920" height="1080" loading="lazy" />
+        </div>
+        <div class="container cta-inner reveal">
+          <h2 id="detail-cta-heading">Ready to get started?</h2>
+          <p>Tell us about your project and we'll respond within one business day.</p>
+          <a href="index.html#contact" class="btn btn--primary btn--lg">Start a Conversation</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" aria-label="Site footer"></footer>
+
+  <script src="footer.js"></script>
+  <script src="services-data.js?v=3"></script>
+  <script src="service-detail.js?v=3"></script>
+</body>
+</html>

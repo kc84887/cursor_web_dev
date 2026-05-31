@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Krishnexora Technologies — premium software development, cloud architecture, and digital transformation for ambitious teams." />
+  <title>Krishnexora Technologies | Premium Software Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link helps keyboard users jump to main content -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="index.html" class="logo" aria-label="Krishnexora Technologies home">
+        <span class="logo-mark" aria-hidden="true">◆</span>
+        <span class="logo-text">
+          <span class="logo-name">Krishnexora</span>
+          <span class="logo-suffix">Technologies</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#process" class="nav-link">Process</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#testimonials" class="nav-link">Clients</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link nav-link--cta">Book a Call</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Banner slider -->
+    <section
+      class="banner-slider"
+      id="banner-slider"
+      aria-label="Featured highlights"
+      aria-roledescription="carousel"
+    >
+      <div class="banner-viewport" id="banner-viewport">
+        <div class="banner-track" id="banner-track">
+        <article class="banner-slide is-active" data-slide="0" aria-hidden="false">
+          <div class="banner-slide-bg">
+            <img src="images/hero.jpg" alt="" width="1920" height="1080" fetchpriority="high" />
+          </div>
+          <div class="container banner-slide-content">
+            <p class="eyebrow">Premium Software Services</p>
+            <h1 id="hero-heading" class="banner-title">
+              <span class="hero-brand-name">Krishnexora</span>
+              <span class="hero-brand-suffix">Technologies</span>
+            </h1>
+            <p class="banner-lead">Software built for <em>teams who ship</em> at scale</p>
+            <div class="banner-actions">
+              <a href="#pricing" class="btn btn--primary">View Plans</a>
+              <a href="#contact" class="btn btn--ghost">Schedule Discovery</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="banner-slide" data-slide="1" aria-hidden="true">
+          <div class="banner-slide-bg">
+            <img src="images/services/custom-platforms.jpg" alt="" width="1920" height="1080" loading="lazy" />
+          </div>
+          <div class="container banner-slide-content">
+            <p class="eyebrow">Custom Platforms</p>
+            <h2 class="banner-title">Build products that <em>scale with you</em></h2>
+            <p class="banner-lead">Full-stack engineering, CI/CD, and architecture designed for funded startups and enterprise teams.</p>
+            <div class="banner-actions">
+              <a href="service-detail.html?service=custom-platforms" class="btn btn--primary">Explore Service</a>
+              <a href="#contact" class="btn btn--ghost">Get a Quote</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="banner-slide" data-slide="2" aria-hidden="true">
+          <div class="banner-slide-bg">
+            <img src="images/services/ai-integration.jpg" alt="" width="1920" height="1080" loading="lazy" />
+          </div>
+          <div class="container banner-slide-content">
+            <p class="eyebrow">AI Integration</p>
+            <h2 class="banner-title">Ship <em>production-grade AI</em> fast</h2>
+            <p class="banner-lead">RAG pipelines, LLM workflows, and intelligent automation with guardrails your compliance team trusts.</p>
+            <div class="banner-actions">
+              <a href="service-detail.html?service=ai-integration" class="btn btn--primary">Explore Service</a>
+              <a href="#contact" class="btn btn--ghost">Book a Call</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="banner-slide" data-slide="3" aria-hidden="true">
+          <div class="banner-slide-bg">
+            <img src="images/services/dedicated-teams.jpg" alt="" width="1920" height="1080" loading="lazy" />
+          </div>
+          <div class="container banner-slide-content">
+            <p class="eyebrow">Dedicated Teams</p>
+            <h2 class="banner-title">Senior engineers, <em>embedded with you</em></h2>
+            <p class="banner-lead">Squads with tech leads, weekly demos, and SLA-backed delivery — an extension of your engineering org.</p>
+            <div class="banner-actions">
+              <a href="service-detail.html?service=dedicated-teams" class="btn btn--primary">Explore Service</a>
+              <a href="#pricing" class="btn btn--ghost">View Pricing</a>
+            </div>
+          </div>
+        </article>
+        </div>
+      </div>
+
+      <div class="banner-controls container" aria-label="Banner navigation">
+        <button type="button" class="banner-btn" id="banner-prev" aria-label="Previous slide">←</button>
+        <div class="banner-dots" id="banner-dots" role="tablist" aria-label="Choose slide"></div>
+        <button type="button" class="banner-btn" id="banner-next" aria-label="Next slide">→</button>
+      </div>
+
+      <p class="visually-hidden" id="banner-live" aria-live="polite" aria-atomic="true"></p>
+    </section>
+
+    <!-- Hero stats -->
+    <section class="hero hero--stats" aria-label="Company highlights">
+      <div class="container hero-inner">
+        <dl class="hero-stats reveal" aria-label="Company highlights">
+          <div class="stat">
+            <dt class="stat-value" data-count="120">0</dt>
+            <dd class="stat-label">Products shipped</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat-value" data-count="98">0</dt>
+            <dd class="stat-label">Client retention %</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat-value" data-count="14">0</dt>
+            <dd class="stat-label">Avg. years partnership</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Trusted by -->
+    <section class="trust" aria-label="Trusted by leading companies">
+      <div class="container">
+        <p class="trust-label">Trusted by teams at</p>
+        <ul class="trust-logos" role="list">
+          <li>Vertex Labs</li>
+          <li>Orbit Capital</li>
+          <li>Helix Health</li>
+          <li>Meridian AI</li>
+          <li>Atlas Commerce</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">What we deliver</p>
+          <h2 id="services-heading">End-to-end software expertise</h2>
+          <p class="section-lead">
+            From strategy to production — every engagement is led by senior engineers and backed by measurable outcomes.
+          </p>
+        </header>
+
+        <div class="services-grid">
+          <a href="service-detail.html?service=custom-platforms" class="service-card service-card--link reveal">
+            <div class="service-card-media">
+              <img src="images/services/custom-platforms.jpg" alt="Custom platform development" width="800" height="600" loading="lazy" />
+            </div>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>Custom Platforms</h3>
+            <p>Scalable web and mobile applications with clean architecture, rigorous testing, and CI/CD from day one.</p>
+            <ul class="service-tags" role="list">
+              <li>React / Next.js</li>
+              <li>Node & Python</li>
+              <li>PostgreSQL</li>
+            </ul>
+            <span class="service-card-cta">Learn more →</span>
+          </a>
+
+          <a href="service-detail.html?service=cloud-devops" class="service-card service-card--link reveal">
+            <div class="service-card-media">
+              <img src="images/services/cloud-devops.jpg" alt="Cloud and DevOps infrastructure" width="800" height="600" loading="lazy" />
+            </div>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
+            </div>
+            <h3>Cloud & DevOps</h3>
+            <p>Infrastructure as code, observability stacks, and cost-optimized deployments on AWS, GCP, and Azure.</p>
+            <ul class="service-tags" role="list">
+              <li>Kubernetes</li>
+              <li>Terraform</li>
+              <li>Datadog</li>
+            </ul>
+            <span class="service-card-cta">Learn more →</span>
+          </a>
+
+          <a href="service-detail.html?service=security-compliance" class="service-card service-card--link reveal">
+            <div class="service-card-media">
+              <img src="images/services/security-compliance.jpg" alt="Security and compliance solutions" width="800" height="600" loading="lazy" />
+            </div>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <h3>Security & Compliance</h3>
+            <p>SOC 2 readiness, penetration testing, and secure SDLC practices woven into your delivery pipeline.</p>
+            <ul class="service-tags" role="list">
+              <li>SOC 2</li>
+              <li>HIPAA</li>
+              <li>Zero-trust</li>
+            </ul>
+            <span class="service-card-cta">Learn more →</span>
+          </a>
+
+          <a href="service-detail.html?service=ai-integration" class="service-card service-card--link reveal">
+            <div class="service-card-media">
+              <img src="images/services/ai-integration.jpg" alt="AI integration and machine learning" width="800" height="600" loading="lazy" />
+            </div>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <h3>AI Integration</h3>
+            <p>Production-grade LLM workflows, RAG pipelines, and intelligent automation that respect your data boundaries.</p>
+            <ul class="service-tags" role="list">
+              <li>RAG</li>
+              <li>Fine-tuning</li>
+              <li>MLOps</li>
+            </ul>
+            <span class="service-card-cta">Learn more →</span>
+          </a>
+
+          <a href="service-detail.html?service=product-design" class="service-card service-card--link reveal">
+            <div class="service-card-media">
+              <img src="images/services/product-design.jpg" alt="Product design and UX research" width="800" height="600" loading="lazy" />
+            </div>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+            </div>
+            <h3>Product Design</h3>
+            <p>Research-driven UX, design systems, and prototypes that align stakeholders before a single line of code.</p>
+            <ul class="service-tags" role="list">
+              <li>Figma</li>
+              <li>Design tokens</li>
+              <li>Usability testing</li>
+            </ul>
+            <span class="service-card-cta">Learn more →</span>
+          </a>
+
+          <a href="service-detail.html?service=dedicated-teams" class="service-card service-card--link reveal">
+            <div class="service-card-media">
+              <img src="images/services/dedicated-teams.jpg" alt="Dedicated engineering teams collaboration" width="800" height="600" loading="lazy" />
+            </div>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+            </div>
+            <h3>Dedicated Teams</h3>
+            <p>Embedded squads that operate as an extension of your engineering org — with weekly demos and transparent velocity.</p>
+            <ul class="service-tags" role="list">
+              <li>Staff aug</li>
+              <li>Tech lead</li>
+              <li>SLA-backed</li>
+            </ul>
+            <span class="service-card-cta">Learn more →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section process" id="process" aria-labelledby="process-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">How we work</p>
+          <h2 id="process-heading">A proven delivery framework</h2>
+        </header>
+
+        <ol class="process-steps">
+          <li class="process-step reveal">
+            <div class="process-step-media">
+              <img src="images/process/discovery.jpg" alt="Team discovery workshop" width="800" height="600" loading="lazy" />
+            </div>
+            <div class="process-step-body">
+              <span class="step-num" aria-hidden="true">01</span>
+              <h3>Discovery</h3>
+              <p>Deep-dive workshops to map goals, constraints, and success metrics before we propose scope.</p>
+            </div>
+          </li>
+          <li class="process-step reveal">
+            <div class="process-step-media">
+              <img src="images/process/architecture.jpg" alt="Technical architecture planning" width="800" height="600" loading="lazy" />
+            </div>
+            <div class="process-step-body">
+              <span class="step-num" aria-hidden="true">02</span>
+              <h3>Architecture</h3>
+              <p>Technical blueprints, risk registers, and phased roadmaps with fixed milestones and budgets.</p>
+            </div>
+          </li>
+          <li class="process-step reveal">
+            <div class="process-step-media">
+              <img src="images/process/build.jpg" alt="Software development and shipping" width="800" height="600" loading="lazy" />
+            </div>
+            <div class="process-step-body">
+              <span class="step-num" aria-hidden="true">03</span>
+              <h3>Build & Ship</h3>
+              <p>Two-week sprints, daily standups, and staging environments you can demo to investors anytime.</p>
+            </div>
+          </li>
+          <li class="process-step reveal">
+            <div class="process-step-media">
+              <img src="images/process/operate.jpg" alt="Operations and monitoring dashboard" width="800" height="600" loading="lazy" />
+            </div>
+            <div class="process-step-body">
+              <span class="step-num" aria-hidden="true">04</span>
+              <h3>Operate</h3>
+              <p>24/7 monitoring, incident response, and continuous improvement backed by real SLAs.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Showcase -->
+    <section class="section showcase" aria-labelledby="showcase-heading">
+      <div class="container showcase-grid">
+        <figure class="showcase-media reveal">
+          <img
+            src="images/cta.jpg"
+            alt="Krishnexora Technologies team collaborating on a software project"
+            width="960"
+            height="640"
+            loading="lazy"
+          />
+        </figure>
+        <div class="showcase-content reveal">
+          <p class="eyebrow">Why Krishnexora</p>
+          <h2 id="showcase-heading">Built for leaders who demand precision</h2>
+          <p class="section-lead">
+            Senior-only teams, transparent delivery, and outcomes you can measure — from first sprint to years of partnership.
+          </p>
+          <ul class="showcase-list" role="list">
+            <li>Fixed-scope engagements with executive reporting</li>
+            <li>Full source-code ownership from day one</li>
+            <li>Global delivery across San Francisco, London & Singapore</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section pricing" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Investment</p>
+          <h2 id="pricing-heading">Transparent, premium pricing</h2>
+          <p class="section-lead">Every plan includes a dedicated account lead, weekly reporting, and source-code ownership.</p>
+        </header>
+
+        <!-- Billing toggle: monthly vs annual -->
+        <div class="billing-toggle reveal" role="group" aria-label="Billing period">
+          <button type="button" class="billing-btn is-active" id="billing-monthly" aria-pressed="true">Monthly</button>
+          <button type="button" class="billing-btn" id="billing-annual" aria-pressed="false">
+            Annual <span class="billing-save">Save 15%</span>
+          </button>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card reveal" data-plan="starter">
+            <h3 class="price-name">Launch</h3>
+            <p class="price-desc">For MVPs and proof-of-concept builds</p>
+            <p class="price-amount">
+              <span class="price-currency">$</span>
+              <span class="price-value" data-monthly="12000" data-annual="10200">12,000</span>
+              <span class="price-period">/ month</span>
+            </p>
+            <ul class="price-features" role="list">
+              <li>Up to 2 senior engineers</li>
+              <li>40 hours / week capacity</li>
+              <li>Slack + email support</li>
+              <li>Bi-weekly demos</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--block">Get Started</a>
+          </article>
+
+          <article class="price-card price-card--featured reveal" data-plan="growth">
+            <span class="price-badge">Most Popular</span>
+            <h3 class="price-name">Scale</h3>
+            <p class="price-desc">For funded startups scaling product-market fit</p>
+            <p class="price-amount">
+              <span class="price-currency">$</span>
+              <span class="price-value" data-monthly="28000" data-annual="23800">28,000</span>
+              <span class="price-period">/ month</span>
+            </p>
+            <ul class="price-features" role="list">
+              <li>Full squad (5–7 specialists)</li>
+              <li>Tech lead + product designer</li>
+              <li>Priority 4-hour SLA</li>
+              <li>Weekly executive sync</li>
+              <li>Cloud cost optimization</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--block">Get Started</a>
+          </article>
+
+          <article class="price-card reveal" data-plan="enterprise">
+            <h3 class="price-name">Enterprise</h3>
+            <p class="price-desc">For regulated industries and global rollouts</p>
+            <p class="price-amount price-amount--custom">
+              <span class="price-value">Custom</span>
+            </p>
+            <ul class="price-features" role="list">
+              <li>Unlimited squad scaling</li>
+              <li>Dedicated security architect</li>
+              <li>On-site workshops available</li>
+              <li>Custom MSA & compliance</li>
+              <li>99.9% uptime guarantee</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--block">Contact Sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Client stories</p>
+          <h2 id="testimonials-heading">Results that speak for themselves</h2>
+        </header>
+
+        <div class="testimonial-layout">
+          <figure class="testimonial-featured-media reveal">
+            <img
+              src="images/testimonials/sarah-chen.jpg"
+              alt="Krishnexora Technologies client portrait"
+              id="testimonial-featured-img"
+              width="600"
+              height="600"
+              loading="lazy"
+            />
+          </figure>
+
+          <div class="testimonial-slider-wrap">
+            <div class="testimonial-slider" id="testimonial-slider">
+              <blockquote class="testimonial is-active" data-image="images/testimonials/sarah-chen.jpg" cite="#">
+                <p class="testimonial-quote">
+                  "Krishnexora Technologies rebuilt our payments stack in eleven weeks. We processed $40M in the first quarter post-launch — with zero critical incidents."
+                </p>
+                <footer class="testimonial-author">
+                  <img class="testimonial-avatar" src="images/testimonials/sarah-chen.jpg" alt="Sarah Chen" width="56" height="56" loading="lazy" />
+                  <div>
+                    <cite>Sarah Chen</cite>
+                    <span>CTO, Helix Health</span>
+                  </div>
+                </footer>
+              </blockquote>
+
+              <blockquote class="testimonial" data-image="images/testimonials/marcus-webb.jpg" cite="#">
+                <p class="testimonial-quote">
+                  "Their team felt like ours from week one. Transparent velocity, senior talent only, and they actually push back when scope creeps."
+                </p>
+                <footer class="testimonial-author">
+                  <img class="testimonial-avatar" src="images/testimonials/marcus-webb.jpg" alt="Marcus Webb" width="56" height="56" loading="lazy" />
+                  <div>
+                    <cite>Marcus Webb</cite>
+                    <span>VP Engineering, Meridian AI</span>
+                  </div>
+                </footer>
+              </blockquote>
+
+              <blockquote class="testimonial" data-image="images/testimonials/elena-vasquez.jpg" cite="#">
+                <p class="testimonial-quote">
+                  "We went from SOC 2 gap analysis to audit-ready in four months. Worth every dollar of the Enterprise engagement."
+                </p>
+                <footer class="testimonial-author">
+                  <img class="testimonial-avatar" src="images/testimonials/elena-vasquez.jpg" alt="Elena Vasquez" width="56" height="56" loading="lazy" />
+                  <div>
+                    <cite>Elena Vasquez</cite>
+                    <span>CISO, Orbit Capital</span>
+                  </div>
+                </footer>
+              </blockquote>
+            </div>
+
+            <div class="testimonial-controls" role="group" aria-label="Testimonial navigation">
+              <button type="button" class="testimonial-btn" id="testimonial-prev" aria-label="Previous testimonial">←</button>
+              <div class="testimonial-dots" id="testimonial-dots" aria-hidden="true"></div>
+              <button type="button" class="testimonial-btn" id="testimonial-next" aria-label="Next testimonial">→</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Customer reviews & comments -->
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Customer reviews</p>
+          <h2 id="reviews-heading">Trusted by leaders worldwide</h2>
+          <p class="section-lead">Real feedback from teams who partner with Krishnexora Technologies.</p>
+        </header>
+
+        <div class="reviews-layout">
+          <aside class="reviews-summary reveal" aria-label="Overall rating summary">
+            <div class="reviews-score-card">
+              <p class="reviews-score" id="reviews-average">4.9</p>
+              <div class="star-rating star-rating--lg" id="reviews-average-stars" aria-label="4.9 out of 5 stars"></div>
+              <p class="reviews-count"><span id="reviews-total-count">24</span> verified reviews</p>
+            </div>
+            <ul class="reviews-bars" id="reviews-bars" role="list"></ul>
+            <p class="reviews-recommend">98% of clients recommend us</p>
+          </aside>
+
+          <div class="reviews-main">
+            <div class="reviews-toolbar reveal">
+              <div class="reviews-filters" role="tablist" aria-label="Filter reviews by rating">
+                <button type="button" class="reviews-filter is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+                <button type="button" class="reviews-filter" data-filter="5" role="tab" aria-selected="false">5 ★</button>
+                <button type="button" class="reviews-filter" data-filter="4" role="tab" aria-selected="false">4 ★</button>
+                <button type="button" class="reviews-filter" data-filter="3" role="tab" aria-selected="false">3 ★</button>
+              </div>
+            </div>
+
+            <ul class="reviews-grid" id="reviews-grid" role="list"></ul>
+
+            <article class="reviews-form-card reveal" aria-labelledby="review-form-heading">
+              <h3 id="review-form-heading">Share your experience</h3>
+              <p class="reviews-form-desc">Leave a rating and comment about working with our team.</p>
+
+              <form id="review-form" novalidate>
+                <div class="form-row">
+                  <span class="form-label" id="rating-label">Your rating</span>
+                  <div class="star-input" id="star-input" role="radiogroup" aria-labelledby="rating-label">
+                    <button type="button" class="star-input-btn" data-value="1" aria-label="1 star">★</button>
+                    <button type="button" class="star-input-btn" data-value="2" aria-label="2 stars">★</button>
+                    <button type="button" class="star-input-btn" data-value="3" aria-label="3 stars">★</button>
+                    <button type="button" class="star-input-btn" data-value="4" aria-label="4 stars">★</button>
+                    <button type="button" class="star-input-btn" data-value="5" aria-label="5 stars">★</button>
+                  </div>
+                  <input type="hidden" id="review-rating" name="rating" value="" required />
+                  <span class="form-error" id="rating-error" role="alert"></span>
+                </div>
+
+                <div class="form-row">
+                  <label for="review-name">Your name</label>
+                  <input type="text" id="review-name" name="name" required autocomplete="name" placeholder="Jane Smith" />
+                  <span class="form-error" id="review-name-error" role="alert"></span>
+                </div>
+
+                <div class="form-row">
+                  <label for="review-company">Company (optional)</label>
+                  <input type="text" id="review-company" name="company" autocomplete="organization" placeholder="Acme Inc." />
+                </div>
+
+                <div class="form-row">
+                  <label for="review-comment">Your review</label>
+                  <textarea id="review-comment" name="comment" rows="4" required placeholder="Tell others about your experience…"></textarea>
+                  <span class="form-error" id="review-comment-error" role="alert"></span>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--block">Post Review</button>
+                <p class="form-success" id="review-form-success" role="status" hidden>
+                  Thank you! Your review has been posted.
+                </p>
+              </form>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA band -->
+    <section class="cta-band" aria-labelledby="cta-heading">
+      <div class="cta-band-bg" aria-hidden="true">
+        <img src="images/cta.jpg" alt="" width="1920" height="1080" loading="lazy" />
+      </div>
+      <div class="container cta-inner reveal">
+        <h2 id="cta-heading">Ready to build something exceptional?</h2>
+        <p>Book a 30-minute discovery call. No pitch deck — just honest technical conversation.</p>
+        <a href="#contact" class="btn btn--primary btn--lg">Book Discovery Call</a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <figure class="contact-media">
+            <img
+              src="images/contact.jpg"
+              alt="Contact Krishnexora Technologies — speak with our team"
+              width="600"
+              height="450"
+              loading="lazy"
+            />
+          </figure>
+          <p class="eyebrow">Get in touch</p>
+          <h2 id="contact-heading">Start your project</h2>
+          <p class="section-lead">
+            Tell us about your goals. We respond within one business day with next steps and availability.
+          </p>
+          <address class="contact-details">
+            <p><strong>Email</strong> <a href="mailto:hello@krishnexora.com">hello@krishnexora.com</a></p>
+            <p><strong>Phone</strong> <a href="tel:+18005551234">+1 (800) 555-1234</a></p>
+            <p><strong>HQ</strong> San Francisco · London · Singapore</p>
+          </address>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" required autocomplete="name" placeholder="Jane Smith" />
+            <span class="form-error" id="name-error" role="alert"></span>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Work email</label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="jane@company.com" />
+            <span class="form-error" id="email-error" role="alert"></span>
+          </div>
+
+          <div class="form-row">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company" autocomplete="organization" placeholder="Acme Inc." />
+          </div>
+
+          <div class="form-row">
+            <label for="budget">Estimated budget</label>
+            <select id="budget" name="budget" required>
+              <option value="">Select a range</option>
+              <option value="under-25k">Under $25k / month</option>
+              <option value="25-50k">$25k – $50k / month</option>
+              <option value="50-100k">$50k – $100k / month</option>
+              <option value="100k+">$100k+ / month</option>
+            </select>
+            <span class="form-error" id="budget-error" role="alert"></span>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Project details</label>
+            <textarea id="message" name="message" rows="4" required placeholder="What are you building? Timeline? Tech stack?"></textarea>
+            <span class="form-error" id="message-error" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--block" id="submit-btn">
+            Send Inquiry
+          </button>
+
+          <p class="form-success" id="form-success" role="status" hidden>
+            Thank you! We'll be in touch within one business day.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Site footer"></footer>
+
+  <script src="footer.js"></script>
+  <script src="reviews.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
